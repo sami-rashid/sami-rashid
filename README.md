@@ -23,10 +23,10 @@ I am a Research Assistant at [CCDS](https://ccds.ai/), Independent University, B
 <br clear="both">
 
 <p>
-  <a href="https://github.com/sami-rashid/listen-pages"><img src="assets/listen-pages-2.png" align="left" width="22%" alt="A listen page with the current table cell highlighted and a player below"></a>
+  <a href="https://github.com/sami-rashid/listen-pages"><img src="assets/listen-pages.png" align="left" width="22%" alt="A listen page with the current table cell highlighted and a player below"></a>
   <b><a href="https://github.com/sami-rashid/listen-pages">listen-pages</a></b><br>
   Turns a document, a paper or a long AI reply into a web page that reads itself aloud.<br>
-  <sub>Python · JavaScript · PyTorch · Kokoro TTS · MCP</sub>
+  <sub>Python · JavaScript · PyTorch · Kokoro TTS · MCP</sub><br>&nbsp;
 </p>
 <br clear="both">
 
