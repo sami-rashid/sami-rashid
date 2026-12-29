@@ -23,49 +23,49 @@ Questions I work on:
 ## 📄 Selected research
 
 <p>
-  <a href="https://arxiv.org/abs/2612.42216"><img src="assets/failure-detection.png" align="left" width="400" alt="A detector flags messages in a team of LLM agents; discarding or revising a correct answer makes it wrong, while regenerating keeps it correct"></a>
-  <b>How Good Must a Detector Be? Graded Failure Detection for LLM Multi-Agent Systems</b><br><br>
-  <b>Accepted at AAMAS 2027</b> · First author · <a href="https://arxiv.org/abs/2612.42216">arXiv</a> · <a href="https://github.com/sami-rashid/graded-failure-detection">Code</a><br><br>
+  <a href="https://arxiv.org/abs/2612.42216"><img src="assets/failure-detection.png" align="left" width="230" alt="A detector flags messages in a team of LLM agents; discarding or revising a correct answer makes it wrong, while regenerating keeps it correct"></a>
+  <b>How&nbsp;Good&nbsp;Must a Detector Be? Graded Failure Detection for LLM Multi-Agent Systems</b><br>
+  <b>Accepted at AAMAS 2027</b> · First author · <a href="https://arxiv.org/abs/2612.42216">arXiv</a> · <a href="https://github.com/sami-rashid/graded-failure-detection">Code</a><br>
   Catching most errors is not enough: false alarms can damage correct answers and leave a team of agents worse off.
 </p>
 <br clear="both">
 
 <p>
-  <a href="https://arxiv.org/abs/2612.14333"><img src="assets/emotion.png" align="left" width="400" alt="Heatmaps of steering strength between five languages for three models"></a>
-  <b>Emotion Activation Steering Across Languages</b><br><br>
-  Under review for NAACL 2027 · <a href="https://arxiv.org/abs/2612.14333">arXiv</a> · <a href="https://github.com/mubtasimahasan/emotion-activation-steering">Code</a><br><br>
+  <a href="https://arxiv.org/abs/2612.14333"><img src="assets/emotion.png" align="left" width="230" alt="Heatmaps of steering strength between five languages for three models"></a>
+  <b>Emotion&nbsp;Activation&nbsp;Steering Across Languages</b><br>
+  Under review for NAACL 2027 · <a href="https://arxiv.org/abs/2612.14333">arXiv</a> · <a href="https://github.com/mubtasimahasan/emotion-activation-steering">Code</a><br>
   Emotion directions learned in one language can steer text in four others, including Bangla.
 </p>
 <br clear="both">
 
 <p>
-  <img src="assets/doc-ifeval.png" align="left" width="400" alt="A membership form whose fields must satisfy linked constraints">
-  <b>Doc-IFEval: Evaluating Instruction Following for Document Forms</b><br><br>
-  Under review for NAACL 2027<br><br>
+  <img src="assets/doc-ifeval.png" align="left" width="230" alt="A membership form whose fields must satisfy linked constraints">
+  <b>Doc-IFEval:&nbsp;Evaluating&nbsp;Instruction Following for Document Forms</b><br>
+  Under review for NAACL 2027<br>
   Tests whether vision-language models can fill in and read forms while following several instructions at once.
 </p>
 <br clear="both">
 
 <p>
-  <img src="assets/code-attention.png" align="left" width="400" alt="A code LLM names line 4 as vulnerable while its attention peaks on line 3">
-  <b>Between the Line and the Verdict: Attention in Code LLMs</b><br><br>
-  Under review for NAACL 2027<br><br>
+  <img src="assets/code-attention.png" align="left" width="230" alt="A code LLM names line 4 as vulnerable while its attention peaks on line 3">
+  <b>Between&nbsp;the&nbsp;Line and the Verdict: Attention in Code LLMs</b><br>
+  Under review for NAACL 2027<br>
   In the layers examined, a code LLM's attention finds the vulnerable line no more reliably than picking the longest line.
 </p>
 <br clear="both">
 
 <p>
-  <img src="assets/token-dpo.png" align="left" width="400" alt="Overview of building hard negatives by swapping clinical entities">
-  <b>Does Token-Level Weighting Find the Clinically Decisive Tokens?</b><br><br>
-  In preparation · First author<br><br>
+  <img src="assets/token-dpo.png" align="left" width="230" alt="Overview of building hard negatives by swapping clinical entities">
+  <b>Does&nbsp;Token-Level&nbsp;Weighting Find the Clinically Decisive Tokens?</b><br>
+  In preparation · First author<br>
   Swapping clinical entities in correct answers moves the preference margin on the decisive tokens 20 times more than token weighting does.
 </p>
 <br clear="both">
 
 <p>
-  <a href="https://doi.org/10.7910/DVN/DVQ0XJ"><img src="assets/brickfield.png" align="left" width="400" alt="Satellite image with brick kilns outlined by type"></a>
-  <b>A Nationwide Satellite Dataset of Brick Kilns in Bangladesh</b><br><br>
-  Under review at Scientific Reports · First author · <a href="https://doi.org/10.7910/DVN/DVQ0XJ">Data</a><br><br>
+  <a href="https://doi.org/10.7910/DVN/DVQ0XJ"><img src="assets/brickfield.png" align="left" width="230" alt="Satellite image with brick kilns outlined by type"></a>
+  <b>A&nbsp;Nationwide&nbsp;Satellite Dataset of Brick Kilns in Bangladesh</b><br>
+  Under review at Scientific Reports · First author · <a href="https://doi.org/10.7910/DVN/DVQ0XJ">Data</a><br>
   Kilns annotated pixel by pixel across all 64 districts.
 </p>
 <br clear="both">
@@ -75,15 +75,15 @@ Full titles, authors, earlier papers and BICAS-VL (scheduling tool calls for vis
 ## 🛠️ Open source
 
 <p>
-  <a href="https://github.com/sami-rashid/listen-pages"><img src="assets/listen-pages.png" align="left" width="400" alt="A listen page with the current table cell highlighted and a player below"></a>
-  <b><a href="https://github.com/sami-rashid/listen-pages">listen-pages</a></b><br><br>
+  <a href="https://github.com/sami-rashid/listen-pages"><img src="assets/listen-pages.png" align="left" width="230" alt="A listen page with the current table cell highlighted and a player below"></a>
+  <b><a href="https://github.com/sami-rashid/listen-pages">listen-pages</a></b><br>
   Turns a document or a long AI reply into a page that reads itself aloud, with phrase highlighting.
 </p>
 <br clear="both">
 
 <p>
-  <a href="https://github.com/sami-rashid/Vector-Graph-Hybrid-RAG-Cybersecurity-SMEs"><img src="assets/rag.png" align="left" width="400" alt="Bar chart of answer quality for vector, graph and hybrid retrieval across six models"></a>
-  <b><a href="https://github.com/sami-rashid/Vector-Graph-Hybrid-RAG-Cybersecurity-SMEs">Vector, Graph and Hybrid RAG</a></b><br><br>
+  <a href="https://github.com/sami-rashid/Vector-Graph-Hybrid-RAG-Cybersecurity-SMEs"><img src="assets/rag.png" align="left" width="230" alt="Bar chart of answer quality for vector, graph and hybrid retrieval across six models"></a>
+  <b><a href="https://github.com/sami-rashid/Vector-Graph-Hybrid-RAG-Cybersecurity-SMEs">Vector,&nbsp;Graph&nbsp;and Hybrid RAG</a></b><br>
   Compares three retrieval strategies across six open LLMs on cybersecurity questions.
 </p>
 <br clear="both">
