@@ -1,8 +1,8 @@
-### Hi, I'm Sami 👋
+<h3 align="center">Hi, I'm Sami 👋</h3>
+
+<p align="center"><a href="https://sami-rashid.github.io"><img src="https://img.shields.io/badge/Website-1772d0?style=flat-square" height="22" alt="Website"></a> <a href="https://scholar.google.com/citations?user=gre1Rt4AAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-1772d0?style=flat-square" height="22" alt="Google Scholar"></a> <a href="https://sami-rashid.github.io/cv.pdf"><img src="https://img.shields.io/badge/CV-1772d0?style=flat-square" height="22" alt="CV"></a> <a href="https://www.linkedin.com/in/sami5800"><img src="https://img.shields.io/badge/LinkedIn-1772d0?style=flat-square" height="22" alt="LinkedIn"></a> <a href="https://orcid.org/0009-0002-9723-0269"><img src="https://img.shields.io/badge/ORCID-1772d0?style=flat-square" height="22" alt="ORCID 0009-0002-9723-0269"></a> <a href="mailto:samirashid5800@gmail.com"><img src="https://img.shields.io/badge/samirashid5800%40gmail.com-1772d0?style=flat-square" height="22" alt="Email samirashid5800@gmail.com"></a></p>
 
 I am a Research Assistant at [CCDS](https://ccds.ai/), Independent University, Bangladesh, where I build systems with LLMs and study how to catch and correct their mistakes, mostly in multi-agent teams. I also work on activation steering, preference fine-tuning and world models.
-
-<p><a href="https://sami-rashid.github.io"><img src="https://img.shields.io/badge/Website-1772d0?style=flat-square" height="22" alt="Website"></a> <a href="https://scholar.google.com/citations?user=gre1Rt4AAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-1772d0?style=flat-square" height="22" alt="Google Scholar"></a> <a href="https://sami-rashid.github.io/cv.pdf"><img src="https://img.shields.io/badge/CV-1772d0?style=flat-square" height="22" alt="CV"></a> <a href="https://www.linkedin.com/in/sami5800"><img src="https://img.shields.io/badge/LinkedIn-1772d0?style=flat-square" height="22" alt="LinkedIn"></a> <a href="https://orcid.org/0009-0002-9723-0269"><img src="https://img.shields.io/badge/ORCID-1772d0?style=flat-square" height="22" alt="ORCID 0009-0002-9723-0269"></a> <a href="mailto:samirashid5800@gmail.com"><img src="https://img.shields.io/badge/samirashid5800%40gmail.com-1772d0?style=flat-square" height="22" alt="Email samirashid5800@gmail.com"></a></p>
 
 ## 🛠️ Projects
 
